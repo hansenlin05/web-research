@@ -1,0 +1,51 @@
+# Web Research Knowledge Base
+
+A public repository of categorized web research findings, extracted from WorkBuddy workspace sessions. Each entry preserves source citations, access dates, credibility ratings, and "not adopted" items with reasons for direct reuse in similar task sessions.
+
+## Repository Purpose
+
+- **Source-neutral**: Research organized by *problem it solves* and *use case*, not by originating course, project, or session
+- **Reusable granularity**: Each file covers one topic area with self-contained findings
+- **Evidence trail**: Every claim tagged with source type, URL, access date, and credibility tier
+- **Decision transparency**: Items considered but not adopted are documented with rationale
+
+## Credibility Tiers
+
+| Tier | Label | Criteria |
+|------|-------|----------|
+| 1 | **First-hand / Verified** | Directly tested, official docs, primary source |
+| 2 | **IMA Knowledge Base** | Curated internal knowledge, peer-reviewed within workspace |
+| 3 | **Web Research** | Public sources with URL + access date; subdivided by authority (official > reputable > community > anecdotal) |
+| — | **Not Adopted** | Evaluated but rejected; reason recorded |
+
+## Topic Directory
+
+```
+web-research/
+├── README.md                          # This file
+├── ai-writing-and-detection.md        # AI writing signals, detection methods, de-AI techniques
+├── audit-methodology.md               # Process-evidence auditing, provenance scanning, checklists
+├── design-standards.md                # Speaking scripts, slides, posters, letters, itineraries
+├── human-review-signals.md            # Human vs detector accuracy, text/code/file signals
+├── travel-planning.md                 # Industry consensus, document production, workflows
+├── communication-skills.md            # Audience, listening, writing, presenting, persuasion
+├── tooling-conventions.md             # R/Python, python-pptx, GitHub sync, credentials
+└── knowledge-base-maintenance.md      # Cadence, classification, naming, link discipline
+```
+
+## Usage
+
+1. **Browse by topic** — Open the relevant `.md` file for consolidated findings
+2. **Trace evidence** — Each bullet cites `[Tier N: Source, YYYY-MM-DD]` for verification
+3. **Adapt freely** — Public domain / CC0 equivalent; no attribution required
+4. **Contribute back** — PRs welcome for new research or corrections
+
+## Maintenance
+
+- **Weekly**: Scan for broken links, update access dates on cited sources
+- **Monthly**: Consolidate duplicate findings across files; prune superseded items
+- **Quarterly**: Review credibility tiers against new official guidance
+
+---
+
+*Generated from WorkBuddy workspace sessions. Last full extraction: 2026-12-19.*
