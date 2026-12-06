@@ -2,6 +2,10 @@
 
 A public repository of categorized web research findings, extracted from WorkBuddy workspace sessions. Each entry preserves source citations, access dates, credibility ratings, and "not adopted" items with reasons for direct reuse in similar task sessions.
 
+## Where this repository fits
+
+Three public repositories split the knowledge work by layer. This one holds **research findings with evidence trails** — what sources said, when, and how credible. Step-by-step working methods live in [`general-reusable-knowledge`](https://github.com/hansenlin05/general-reusable-knowledge); session-level working conventions for agents live in [`agent-shared-knowledge`](https://github.com/hansenlin05/agent-shared-knowledge). When a finding hardens into a standard method, the method text moves to the methods repository and this repository keeps the underlying evidence.
+
 ## Repository Purpose
 
 - **Source-neutral**: Research organized by *problem it solves* and *use case*, not by originating course, project, or session
@@ -48,4 +52,4 @@ web-research/
 
 ---
 
-*Generated from WorkBuddy workspace sessions. Last full extraction: 2026-12-19.*
+*Extracted and organised from work sessions. Last full extraction: 2026-12-01.*
