@@ -4,7 +4,7 @@ A public repository of categorized web research findings, extracted from WorkBud
 
 ## Where this repository fits
 
-Three public repositories split the knowledge work by layer. This one holds **research findings with evidence trails** — what sources said, when, and how credible. Step-by-step working methods live in [`general-reusable-knowledge`](https://github.com/hansenlin05/general-reusable-knowledge); session-level working conventions for agents live in [`agent-shared-knowledge`](https://github.com/hansenlin05/agent-shared-knowledge). When a finding hardens into a standard method, the method text moves to the methods repository and this repository keeps the underlying evidence.
+This repository holds the **evidence layer** of a three-layer split: findings with sources, access dates, and credibility tiers. The full contract between layers — methods in [`general-reusable-knowledge`](https://github.com/hansenlin05/general-reusable-knowledge), agent conventions in [`agent-shared-knowledge`](https://github.com/hansenlin05/agent-shared-knowledge), and the hardening path from evidence to method — is defined once in [LAYERING.md](https://github.com/hansenlin05/general-reusable-knowledge/blob/main/LAYERING.md).
 
 ## Repository Purpose
 

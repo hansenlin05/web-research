@@ -2,6 +2,8 @@
 
 **Scope**: What human reviewers (teachers, editors, code reviewers, hiring managers) actually notice vs. what AI detectors flag. Evidence-based, descriptive — not prescriptive.
 
+> Layer: **evidence**. Operating manual: [general-reusable-knowledge/topics/human-review-signals.md](https://github.com/hansenlin05/general-reusable-knowledge/blob/main/topics/human-review-signals.md).
+
 ---
 
 ## 1. ACL 2025: Human vs. Detector Accuracy (Primary Evidence)

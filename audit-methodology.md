@@ -2,6 +2,8 @@
 
 **Scope**: Process-evidence auditing principles, code/text provenance scanning, reproducibility checklists, and tool-assisted verification workflows.
 
+> Layer: **evidence**. Operating manual: [general-reusable-knowledge/topics/audit-methodology.md](https://github.com/hansenlin05/general-reusable-knowledge/blob/main/topics/audit-methodology.md).
+
 ---
 
 ## 1. Core Principle: Process Evidence > Surface Style
