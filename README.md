@@ -29,6 +29,7 @@ web-research/
 ├── README.md                          # This file
 ├── ai-writing-and-detection.md        # AI writing signals, detection methods, de-AI techniques
 ├── audit-methodology.md               # Process-evidence auditing, provenance scanning, checklists
+├── academic-formatting.md             # Course-paper and journal formatting: title pages, spacing, captions, acknowledgments, Chicago/AER references
 ├── design-standards.md                # Speaking scripts, slides, posters, letters, itineraries
 ├── human-review-signals.md            # Human vs detector accuracy, text/code/file signals
 ├── travel-planning.md                 # Industry consensus, document production, workflows
