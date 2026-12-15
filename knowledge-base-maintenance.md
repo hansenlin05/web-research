@@ -311,4 +311,4 @@ done
 
 ---
 
-*Last updated: 2026-12-19. Sources re-verified on access dates above.*
+*Last updated: 2026-12-01. Sources re-verified on access dates above.*
