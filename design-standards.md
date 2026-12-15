@@ -93,6 +93,16 @@ title_shape.text_frame.paragraphs[0].font.size = Pt(36)
 
 **Not Adopted**: `python-pptx` for complex layouts — use `workbuddy-pptx` skill / `tencent-pptx` for production decks (Tier 1).
 
+### 2.5 Institutional annual-report slide decks in Chinese settings (2026-12-14)
+
+**Evidence tier**: official education-department and university publishing guidelines (Tier 1), professional slide-design guides (Tier 3), and one first-hand production check (Tier 1). Verbatim quotes and URL-level notes stay in the local evidence file; only consolidated conclusions are published here.
+
+- **Readability floor from official guides**: title at least 36 pt, body at least 24 pt, annotations at least 18 pt; no more than about 24 Chinese characters per line; at most three text colours on one screen; 16:9 with side safe zone about 130 px and top/bottom about 90 px. Sources: Open University of China presentation standard, Henan Education Department courseware specification, and Guangxi University of Chinese Medicine courseware specification, all accessed 2026-12-14. URLs: https://www.ouchn.edu.cn/jgjzn/jxkyglyfwbm/xxzybsztsg/zybzxxzy/967cf61888b143ac8be14c7c256876d9.htm · https://jyt.henan.gov.cn/2016/11-14/1603505.html · https://www.gxtcmu.edu.cn/upload/history/dylc/uploadfiles/jys/2021/2/202102041225591523.pdf
+- **Section divider consensus**: keep only the number and a short title on a transition page; reuse one layout across all dividers; use a strong size contrast between number and title. Professional guides put the number in the 60–144 pt range, with larger values for sparse dividers. Sources: WPS community, KeyNote design blog, BetterPPT, accessed 2026-12-14. URLs: https://home.wps.cn/topic/90620 · https://www.keynote.org.cn/blog/transition-slide-design-2025 · https://betterppt.com/zh/blog/section-divider-slide-design-numbered-chapter-pages-that-do-not-look-empty
+- **Photo grids**: three photos read best in one row, four in 2×2, six in 2×3, nine in 3×3; seven and eight are avoided. Crop to a common height and width instead of stretching, and leave a small gap so faces remain legible. Sources: 2dogPPT and a hands-on review, accessed 2026-12-14. URLs: https://www.2dogppt.com/blog/ppt-multiple-images-grid-layout · https://post.smzdm.com/p/aqrk34px/
+- **Red-and-gold palette caution**: use one red plus neutrals, set body text on red in warm white rather than pure white, and raise the type size one step. Projector colour can shift red toward orange, so check on the target screen. Source: 2dogPPT, accessed 2026-12-14. URL: https://www.2dogppt.com/blog/red-background-ppt-template-usage
+- **Boundary**: no national mandatory slide standard specific to this type of organisational report was found. "Map official document hierarchy rules onto slides" appears only in commercial commentary, so it is not treated as a hard rule. Calligraphic display fonts seen in reference decks depend on fonts that may be missing locally; inventory typefaces before judging visual quality.
+
 ---
 
 ## 3. Academic Posters (36×48 inch / A0 Portrait)
