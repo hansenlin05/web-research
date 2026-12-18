@@ -268,4 +268,66 @@ travel-expense summary --trip yellowknife-2026 --by-cat --by-day
 
 ---
 
-*Last updated: 2026-12-01. Sources re-verified on access dates above.*
+## 9. Passenger baggage, food import, and cold-weather writing tools (2026-12-17)
+
+### 9.1 Three gates that must not be merged
+
+A baggage answer has three separate gates. Security screening follows the departure country. The carrier can add stricter rules. Customs and quarantine follow the arrival country. A solid food item may pass screening in the departure country and still be prohibited at arrival. A battery device may be accepted by one carrier and refused by another.
+
+[Tier 1: CATSA, 2026-12-17] "This list includes permitted, non-permitted and prohibited items for flights originating in Canada. For flights originating outside of Canada, you should check with your airline or travel agent for restrictions." CATSA also states that the screening officer makes the final decision.
+
+[Tier 1: CATSA, 2026-12-17] "Solid food items, such as sandwiches and fruit are permitted in both your carry-on and checked baggage when travelling within Canada. If your destination is outside of Canada, any food not consumed, including food in checked baggage, will be subject to the regulations of the country you are visiting."
+
+### 9.2 Item findings
+
+| Item | Finding | Basis and boundary |
+|---|---|---|
+| Disposable air-activated warmer | Carry-on yes, checked yes. Carry-on powder and granular total is 350 mL or less. Put warmers not needed in flight in checked baggage. | [Tier 1: CATSA, 2026-12-17] official item page. |
+| Battery heated warmer | Treat as a battery device. Keep batteries and devices containing batteries in carry-on. A device with a battery of 100 Wh or less may be checked only with carrier approval. Some carriers are stricter. Air Canada allows battery devices in checked baggage only for a short exempt list. | [Tier 1: CATSA, 2026-12-17], [Tier 1: Air Canada, 2026-12-17]. |
+| Chemical glow stick | No CATSA dedicated item page was found. Apply the liquids, aerosols and gels rule: carry-on container 100 mL or less in one 1 L clear bag; larger sticks go in checked baggage. | [Tier 1: CATSA LAG rule, 2026-12-17]. This is a rule inference, not an item-specific approval. |
+| Mercury fluorescent tube | Do not treat as ordinary baggage. CATSA permits a mercury thermometer in carry-on only for official weather representatives, and in checked baggage only with carrier approval. Air Canada lists mercury as a corrosive substance prohibited in both carry-on and checked baggage. | [Tier 1: CATSA, 2026-12-17], [Tier 1: Air Canada, 2026-12-17]. No first-hand general approval for mercury lamps was found. Use LED instead. |
+| Corded electric kettle | CATSA winter guide explicitly permits kettles in carry-on. Checked baggage is acceptable when the kettle is empty, dry, unplugged and packed against damage. A 110 V kettle is compatible with 120 V supply. | [Tier 1: CATSA, 2026-12-17] for carry-on. Checked packing is [Tier 3: prior cross-source finding]. |
+| Meat food, Canada domestic | CATSA lists meat as a solid food allowed in both carry-on and checked baggage within Canada. Sauces, stews and other non-solid foods are limited to 100 mL containers in carry-on. Frozen liquids are not treated as solids. | [Tier 1: CATSA, 2026-12-17]. |
+| Meat food, arriving in Canada | All food must be declared. From the United States, accompanied meat and poultry may be brought in with retail packaging or identification, proof of origin, and a 20 kg limit. From other countries, fresh, dried and cured meats are not permitted. Only commercially prepared cooked, shelf-stable meat in a sealed container is allowed, with a 20 kg limit and origin marking. Beef is limited to countries of negligible BSE risk. | [Tier 1: CFIA, 2026-12-17]. |
+| Meat food, China domestic | No general prohibition on meat was found. Solid vacuum-packed cooked meat with no liquid or strong odour can be carried or checked. Fresh or frozen meat and meat with sauce should be checked. Strongly scented food is prohibited both ways. Dry ice requires carrier approval, vented packaging, and a 2.5 kg per passenger limit. | [Tier 1: CAAC and China Southern, 2026-12-17]. |
+| Meat entering China | Announcement 470 lists raw or cooked meat, including organs and products, as prohibited in carry-on, separated checked baggage, mail and courier entries. The stated exception requires approval by the competent authority and an official quarantine certificate from the exporting country or region. | [Tier 1: Customs, 2026-12-17]. |
+
+### 9.3 Cold-weather pens
+
+[Tier 3: manufacturer claims, 2026-12-17] Pressurised oil-based refills have the strongest stated low-temperature performance. Fisher Space Pen states approximately -30 F to 250 F, or about -34 C to 121 C. Rite in the Rain No. 97 and Zebra X-701 state -30 F to 250 F. uni Power Tank states -20 C. The shared mechanism is a sealed pressurised refill and thixotropic ink that flows under writing pressure.
+
+The national draft standard for gel pens tests writing after 0 C for 24 hours and after -15 C for 7 days followed by return to room temperature. It does not certify immediate writing at -30 C. Water-based fountain pen ink can thicken or freeze and can leak after thawing. Graphite pencils do not freeze, but the lead is more brittle and the writing is erasable.
+
+Actionable conclusion: for a cold city trip, carry two pressurised oil-based ballpoint pens, keep one in an inner coat pocket and one in the cabin bag, and use a pencil only for drafts. Keep ordinary pens and fountain pens close to the body if used, let a cold pen warm gradually, and do not apply direct heat. Manufacturer temperature claims are not independent test results and do not state how long the pen can work at the lower limit.
+
+### 9.4 Items considered but not adopted
+
+- The TSA glow stick page returned Access Denied during this research. It was not used as first-hand evidence.
+- The Australian airline Airnorth and the Canadian airline Air North have similar names and different policy domains. airnorth.com.au material was not treated as the Canadian carrier's rule.
+- CATSA has no dedicated page for chemical glow sticks or mercury fluorescent tubes. Conclusions for those items are marked as rule inferences rather than item-specific approvals.
+
+Hardened into `general-reusable-knowledge/topics/travel-planning.md` section 5 on 2026-12-17.
+
+### 9.5 Sources
+
+- [Tier 1] CATSA, What can I bring. https://www.catsa-acsta.gc.ca/en/what-can-bring . Accessed 2026-12-17.
+- [Tier 1] CATSA, Hand warmers (carbon-based or air-activated). https://www.catsa-acsta.gc.ca/en/item/hand-warmers-carbon-based-or-air-activated . Accessed 2026-12-17.
+- [Tier 1] CATSA, Winter travel guide. https://www.catsa-acsta.gc.ca/en/winter-travel-guide-seniors . Accessed 2026-12-17.
+- [Tier 1] CATSA, Guidelines for Batteries. https://www.catsa-acsta.gc.ca/en/what-can-bring/guidelines-batteries . Accessed 2026-12-17.
+- [Tier 1] CATSA, Travelling with Solid Food Items. https://www.catsa-acsta.gc.ca/en/travelling-solid-food-items . Accessed 2026-12-17.
+- [Tier 1] CATSA, Liquids, Non-solid Food and Personal Items. https://www.catsa-acsta.gc.ca/en/what-can-bring/liquids-non-solid-food-personal-items . Accessed 2026-12-17.
+- [Tier 1] CATSA, Thermometer containing mercury. https://www.catsa-acsta.gc.ca/en/what-can-bring/item/thermometer-containing-mercury . Accessed 2026-12-17.
+- [Tier 1] Air Canada, Restricted and prohibited items. https://www.aircanada.com/ca/zh/aco/home/plan/baggage/restricted-and-prohibited-items.html . Accessed 2026-12-17.
+- [Tier 1] CFIA, Bringing food into Canada for personal use. https://inspection.canada.ca/en/food-safety-consumers/bring-food-personal-use . Accessed 2026-12-17.
+- [Tier 1] CFIA, Maximum Quantity Limits for Personal Use Exemption. https://inspection.canada.ca/en/about-cfia/acts-and-regulations/list-acts-and-regulations/documents-incorporated-reference/personal-use-exemption . Accessed 2026-12-17.
+- [Tier 1] CAAC, Travel baggage guidance. https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html . Accessed 2026-12-17.
+- [Tier 1] China Southern, Restricted baggage. https://csair.com/tw/tc/tourguide/luggage_service/unchecked_luggage/limit_luggage . Accessed 2026-12-17.
+- [Tier 1] Customs, Announcement 470 prohibited entry list. http://gdfs.customs.gov.cn/hefei_customs/2024-12/03/article_2026060515244818877.html . Accessed 2026-12-17.
+- [Tier 3] Fisher Space Pen, FAQ. https://spacepen.com/faqs . Accessed 2026-12-17.
+- [Tier 3] Rite in the Rain, All-Weather Metal Pen No. 97. https://riteintherain.com/metal-clicker-pen?search=97 . Accessed 2026-12-17.
+- [Tier 3] Zebra Pen Canada, X-701. https://zebrapen.ca/products/x-701-retractable-ballpoint . Accessed 2026-12-17.
+- [Tier 3] uni-ball Australia, Power Tank. https://uniball.com.au/product/uni-power-tank-retractable-ballpoint-pen/ . Accessed 2026-12-17.
+
+---
+
+*Last updated: 2026-12-17. Sources re-verified on access dates above.*
