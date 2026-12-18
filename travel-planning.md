@@ -330,4 +330,53 @@ Hardened into `general-reusable-knowledge/topics/travel-planning.md` section 5 o
 
 ---
 
+## 10. Restaurant hours and same-name ambiguity (2026-12-17)
+
+### 10.1 Main finding
+
+A dinner plan is executable only when the venue is open on the exact date, the closing time covers the latest realistic departure to the evening activity, and the traveller can reach it after the day's activities. A listing that only proves the restaurant exists is weaker than a current weekly schedule, and a normal reporting time is weaker than the earliest possible reporting time.
+
+When the later activity has a variable reporting time, plan against the earliest case. Keep the first choice in the same building or nearest block. An off-site restaurant becomes a conditional backup only after same-day hours and transport are confirmed. If the same-building venue closes before the early case, use a purchased meal or in-room food before the deadline.
+
+### 10.2 Source ranking for restaurant hours
+
+1. The venue's current own page or booking page. It establishes booking contact and current announcements, but may omit weekly hours.
+2. The destination tourism authority page. Treat it as first-hand for the destination's own listing, but note that it may lag.
+3. A map entry with a visible owner-update date. Treat it as merchant-reported current information.
+4. Aggregator pages. Use them as conflict signals only, not as the sole basis for a date-specific anchor.
+
+A conflict on the target weekday does not settle which source is true. It settles the risk level: the venue can remain a phone-confirmation backup, but it cannot be the only dinner anchor.
+
+### 10.3 Same-name venues
+
+Restaurant research must carry city and street address. Same-name results can point to different countries and can crowd out the intended venue. Keep the city and address in the evidence table and in every traveller document that lists the restaurant. A government inspection page for the correct name proves existence or inspection status, not current opening hours.
+
+### 10.4 Consolidated observations
+
+- A hotel restaurant with an official daily evening window was the highest-tolerance choice for a late activity with variable reporting time because it removed transport and weather exposure.
+- A bistro with one first-hand destination listing and one conflicting aggregator listing for Sunday was demoted to a same-day phone-confirmation backup. Cash-only payment and slow service were additional execution constraints.
+- A same-name restaurant had a local presence and a clear same-name result in another country. It was removed when the local aggregator hours did not cover the trip dates; a government inspection page did not rescue it as a dinner plan.
+- A hot-pot venue had agreement for Monday but conflict for Sunday. It was kept only for Monday and only with same-day confirmation.
+- A noodle-house map entry was updated by the owner and conflicted with an older closure note in an earlier research block. The current map entry was used, with a same-day closing-time check.
+- A bistro's own site lacked current hours. An earlier late-night closure note stayed unresolved and was not used for planning.
+
+Hardened into `general-reusable-knowledge/topics/travel-planning.md` section 2 on 2026-12-17.
+
+### 10.5 Sources
+
+- [Tier 1] Nova Hotels, Chateau Nova Yellowknife eat and drink page. https://novahotels.ca/chateau-nova-yellowknife/eat-drink/ . Accessed 2026-12-17.
+- [Tier 1] Spectacular NWT, Bullock's Bistro listing. https://spectacularnwt.com/amenities/bullocks-bistro/ . Accessed 2026-12-17.
+- [Tier 1] Bullock's Bistro reservations. https://www.bullocksbistro.ca/reservations . Accessed 2026-12-17.
+- [Tier 3] Wanderlog, Bullock's Bistro listing. https://wanderlog.com/place/details/2102052/bullocks-bistro . Accessed 2026-12-17.
+- [Tier 1] Northwest Territories Health and Social Services, Hungry Wolf Restaurant inspection page. https://www.hss.gov.nt.ca/en/content/hungry-wolf-restaurant . Accessed 2026-12-17.
+- [Tier 2] Cabin Radio, Hungry Wolf opening report. https://cabinradio.ca/69740/news/yellowknife/hungry-wolf-plots-september-opening-in-downtown-yellowknife . Accessed 2026-12-17.
+- [Tier 3] Restaurant Guru, Hungry Wolf Yellowknife listing. https://restaurantguru.com/The-Hungry-Wolf-Restaurant-Yellowknife . Accessed 2026-12-17.
+- [Tier 2] Google Maps merchant entry, Vietnamese Noodle House. https://maps.app.goo.gl/gJsigYq3TTmDVHS6A . Accessed 2026-12-17.
+- [Tier 1] Vietnamese Noodle House official site. https://thevietnamesenoodlehouse.ca/ . Accessed 2026-12-17.
+- [Tier 3] TripAdvisor, YK Hotpot. https://www.tripadvisor.com/Restaurant_Review-g154966-d11903905-Reviews-YK_Hotpot-Northwest_Territories_Yellowknife.html . Accessed 2026-12-17.
+- [Tier 3] opening-hours.me, YK Hotpot. https://opening-hours.me/06670670/Yk_Hotpot . Accessed 2026-12-17.
+- [Tier 1] Gold Range Bistro official site. https://goldrangebistront.com/ . Accessed 2026-12-17.
+
+---
+
 *Last updated: 2026-12-17. Sources re-verified on access dates above.*
