@@ -27,6 +27,7 @@ This repository holds the **evidence layer** of a three-layer split: findings wi
 ```
 web-research/
 ├── README.md                          # This file
+├── agent-memory-and-workflow.md       # Cross-session memory, handoff, subagents, rule metabolism
 ├── ai-writing-and-detection.md        # AI writing signals, detection methods, de-AI techniques
 ├── audit-methodology.md               # Process-evidence auditing, provenance scanning, checklists
 ├── academic-formatting.md             # Course-paper and journal formatting: title pages, spacing, captions, acknowledgments, Chicago/AER references
@@ -47,6 +48,7 @@ web-research/
 
 ## Maintenance
 
+- **Same-turn backfill (2026-12-29)**: research conclusions, sources, and credibility tiers enter the matching topic file in the same session as the research (merge into an existing file, compress superseded entries to a pointer line, register a new topic file here). Verbatim evidence stays in the local workspace record.
 - **Weekly**: Scan for broken links, update access dates on cited sources
 - **Monthly**: Consolidate duplicate findings across files; prune superseded items
 - **Quarterly**: Review credibility tiers against new official guidance

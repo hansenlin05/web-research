@@ -199,6 +199,24 @@ for md in pathlib.Path('.').rglob('*.md'):
 3. **Audit evidence retention** — How long to keep `git log`, CI logs, scan reports for compliance?
 4. **LLM-assisted audit** — Can an LLM reliably find hallucinated citations in a 50-page doc? (Tier 1: tested, high false negative)
 
+## Error prevention models (2026-12-14)
+
+Backfilled 2026-12-29 from local verbatim record 2026-12-14; method counterpart: `PREFERENCES.md` pre-action rules.
+
+- Checklist two usage modes: "读了你再做" (read-do) vs "做完了再核对" (do-confirm); canonical failure case is the 1935 B-17 gust-lock crash, after which the checklist version accumulated ~1.8M accident-free miles. [Tier 3: 清单宣言 case notes, 2026-12-14]
+- Gawande's failure split: failures of ignorance vs failures of execution; modern professional work fails mostly at execution — knowledge exists but is not delivered reliably. [Tier 3: 清单革命 book review, 2026-12-14]
+- Fifth-generation CRM premise: human error is universal and unavoidable; the management object is standardization of error and Threat & Error Management, not exhortation. [Tier 2: 科普中国 机组资源管理, 2026-12-14]
+- "更小心" (be careful) is the weakest possible action item and must be banned from action lists; blameless RCA asks "why did the system let the person err"; every improvement item needs an owner, a deadline, and a production test proving the failure class does not recur. [Tier 3: cndevops incident handbook, Tencent Cloud SRE article, 2026-12-14]
+- Hardened: prevention rules live in `agent-shared-knowledge/PREFERENCES.md` pre-action sections; evidence retained here.
+
+## Knowledge-base read loop (2026-12-17)
+
+Backfilled 2026-12-29 from local verbatim record 2026-12-17.
+
+- "A knowledge base you do not consult at the start of new work is just expensive documentation. … The failure is not capture. It is the read loop." Trigger consumption at the start of work, make "did anyone here ever work on something like this before?" a required field; measure citations, not content. [Tier 3: vernonmcintosh.com, 2026-12-17]
+- "A lesson that lives only in a document relies on someone remembering to read it, which is the mechanism that has already failed. … A lesson that changes the estimating template, the kick-off checklist … will be applied automatically." Embedding into the artefact used at decision time beats filing into a repository. [Tier 3: ettex.cloud, 2026-12-17]
+- 2026-12-29 extension: the read loop was applied to research stock — internal-stock check at task start (`查重：` hook line) plus same-turn backfill of research conclusions; see `agent-shared-knowledge/PREFERENCES.md` 「联网调研落盘」.
+
 ---
 
-*Last updated: 2026-12-08. Sources re-verified on access dates above.*
+*Last updated: 2026-12-29. Sources re-verified on access dates above.*

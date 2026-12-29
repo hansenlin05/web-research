@@ -389,6 +389,13 @@ if __name__ == "__main__":
 3. **Monorepo vs polyrepo for tooling scripts** — Currently per-project; shared `scripts/` repo under consideration
 4. **python-pptx alternatives** — `unoconv` + LibreOffice headless for fidelity; slower but accurate
 
+## GitHub visibility and relay (2026-12-13)
+
+Backfilled 2026-12-29 from local verbatim record 2026-12-13.
+
+- Visibility matrix: Public = everyone on the internet; Private = you plus people you share access with; Internal = enterprise organization members only (GitHub Enterprise Cloud). [Tier 1: docs.github.com 关于仓库, 2026-12-13]
+- Cross-machine relay precedent: handover works by pulling a repository that carries shared memory files; resuming requires verifying state against repository facts and reporting mismatches, not guessing. "最终效果不是两台电脑实时同步…另一台电脑拉取后重建状态." [Tier 3: Gitee WorkResume (MIT), Juejin Agent Handoff v0.6.0, 2026-12-13]
+
 ---
 
-*Last updated: 2026-12-01. Sources re-verified on access dates above.*
+*Last updated: 2026-12-29. Sources re-verified on access dates above.*
