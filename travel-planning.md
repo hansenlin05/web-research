@@ -379,4 +379,23 @@ Hardened into `general-reusable-knowledge/topics/travel-planning.md` section 2 o
 
 ---
 
-*Last updated: 2026-12-17. Sources re-verified on access dates above.*
+## 11. Employee-escort venue visits: guest conversation and hard-window trade-offs
+
+**Conclusion**. When an employee offers to escort guests through a workplace venue, treat the visit as a favour squeezed between meetings, not a guided product. Prepare two to four brief questions keyed to the physical route, let the host lead, and stop when she moves on. Keep conversation about the place and its design. Do not ask about compensation, level, performance management, layoffs, politics, badge or security detail, or a job referral. Gender does not change the approach.
+
+A second rule concerns same-day sequencing. An in-person registration that is only open on the travel day is a hard window. When a later hard anchor is moved earlier, drop or compress flexible stops rather than attempting to keep every stop. A campus stop with no later slot is effectively cancelled when postponed; a market area already scheduled on a later day can genuinely move.
+
+**Evidence and grading**.
+
+- [Tier 1, fact] Amazon Spheres official visit page. Adults 18+ need government photo ID at the reception desk. Badged employees may bring guests Monday to Friday, 9:00 to 17:30. Bags are limited to 12 by 12 inches and no bag check is offered. Visitors stay on walkways and do not touch plants. https://www.seattlespheres.com/visit-spheres . Accessed 2026-12-30.
+- [Tier 1, fact] Amazon's own Spheres tour article. Pink-shirted horticulture experts are stationed around the Spheres to answer questions. About 60 to 70 people work in the building daily. https://www.aboutamazon.com/news/workplace/amazon-spheres-seattle-inside-tour . Accessed 2026-12-30.
+- [Tier 1, fact] GeekWire five-year review. There are no birds or butterflies because birds damage plants. Rubi is a 55-foot ficus lowered through a roof opening; its canopy has doubled. https://www.geekwire.com/2023/inside-amazons-spheres-after-five-years-the-plants-and-employees-are-living-well-together . Accessed 2026-12-30.
+- [Tier 2, fact] Yakima Herald visitor account. The suspended meeting room beside Rubi is reached by a gently swaying bridge. https://www.yakimaherald.com/magazine/travel/regional/inside-the-amazon-spheres/article_a0647d0a-f737-11e8-bfed-ff5a85070868.html . Accessed 2026-12-30.
+- [Tier 3, inference] Employee blog summary. Staff describe the Spheres mainly as an interesting place to take guests and a change of pace rather than a primary desk. https://blog.ultranurd.net/?p=3584 . Accessed 2026-12-30.
+- [Inference] Route-keyed prompts reduce silence because each stop supplies a concrete observation. Unverified items include seasonal displays and the specific employee's time pressure on the day.
+
+Hardened into local trip records on 2026-12-30. No gender-specific script was adopted.
+
+---
+
+*Last updated: 2026-12-30. Sources re-verified on access dates above.*
