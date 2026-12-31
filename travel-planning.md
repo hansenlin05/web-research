@@ -398,4 +398,20 @@ Hardened into local trip records on 2026-12-30. No gender-specific script was ad
 
 ---
 
+## 12. Hotel toiletry bottle size as a packing input (2026-12-30)
+
+**Conclusion**. Whether a hotel supplies large pump bottles rather than small travel-size bottles can be determined, but the reliability depends on the source tier. Destination legislation on a government site is the most stable and binding source; chain sustainability pages are stable but bind only at brand level; a hotel's room-amenities page confirms that toiletries are supplied but never states bottle size; booking-platform amenity fields and guest photos are case-specific and go stale. No source guarantees that a specific room has large bottles on a specific night, so a decision to omit personal toiletries stays an inference with a named source tier, not a fact.
+
+**Evidence and grading**.
+
+- [Tier 1, fact] Washington State RCW 70A.245.140. Lodging establishments with 50+ units may not provide personal care products in plastic containers under six ounces beginning January 1, 2027; under-50 lodgings follow January 1, 2028. Products may be made available on request. Nothing in the law restricts plastic refillable bulk dispensers, and nothing requires them. https://app.leg.wa.gov/RCW/default.aspx?cite=70A.245.140 . Accessed 2026-12-30.
+- [Tier 1, fact] Washington Department of Ecology, mini toiletries in lodgings law. States the same two dates and the 6-ounce threshold, and notes IHG, Marriott and Hyatt already switched to larger bottles. https://ecology.wa.gov/waste-toxics/reducing-recycling-waste/plastics/toiletries-in-lodgings . Accessed 2026-12-30.
+- [Tier 2, fact] Los Angeles Times, 2018-05-05. Marriott and InterContinental began replacing individual bottles with locked wall-mounted pump dispensers across more than a dozen chains. https://www.latimes.com/la-fi-travel-briefcase-hotel-shampoo-bottles-20180505-story.html . Accessed 2026-12-30.
+- [Tier 2, fact] Canadian Geographic. Marriott announced phasing out single-use toiletries across 7,000+ hotels in favour of larger pump bottles. https://canadiangeographic.ca . Accessed 2026-12-30.
+- [Tier 3, fact limited to existence] HotelsCombined and Trip.com amenity lists for Yellowknife properties (Explorer Hotel, Discovery Inn, Jenny's Guest House) enumerate free toiletries, shampoo, body soap, conditioner and hairdryer but give no bottle size. https://www.hotelscombined.com.sg/Hotel/The_Explorer_Hotel_Yellowknife.htm . Accessed 2026-12-30.
+
+**Applied to this traveller's two trips**. The Seattle Hyatt is a large chain property in a jurisdiction with a 2027 law plus a published chain policy, so large bottles are a high-confidence inference; January 1 falls inside the stay. The Yellowknife property is an independent local hotel outside those chain policies and outside Washington law; the traveller's first-hand observation of small bottles is fact scoped to that one property and that stay, with no authoritative public source confirming bottle size. The general planning rule is to carry sufficient toiletries when the only evidence is a case observation or a platform amenity field, and to reduce only when a law plus a chain policy align. Verbatim evidence is in the local research log only.
+
+---
+
 *Last updated: 2026-12-30. Sources re-verified on access dates above.*
