@@ -35,6 +35,7 @@ web-research/
 ├── human-review-signals.md            # Human vs detector accuracy, text/code/file signals
 ├── travel-planning.md                 # Industry consensus, document production, workflows
 ├── identity-and-residency-planning.md # HK/mainland residency paths, nationality, official fees
+├── mobile-roaming-and-gms.md          # China-Mobile roaming, Google services abroad, GMS attestation, US bands
 ├── communication-skills.md            # Audience, listening, writing, presenting, persuasion
 ├── tooling-conventions.md             # R/Python, python-pptx, GitHub sync, credentials
 └── knowledge-base-maintenance.md      # Cadence, classification, naming, link discipline
