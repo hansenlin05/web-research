@@ -23,7 +23,7 @@ The single most decision-relevant fact is whether the person is still treated as
 - Category C: qualifying-university bachelor's within 5 years + <3 years experience; annual quota 10,000, first-come-first-served; not for non-local students who earned a bachelor's at a Hong Kong local assessed programme; 24 months.
 - No sponsor needed for first application; free to change jobs or start a business during the visa period.
 - Renewal requires Hong Kong employment with stable income or an active business; one-off initial-stay arrangement only. Top-tier (in HK >=2 years and prior-year salaries tax assessable income >= HKD 2M) may get 6 years.
-- Qualifying-university list updates annually: 199 -> 200 (2026-01-01) -> 197 (2027-01-01, government gazette 2026-12-28). Whether one's school is on the current list decides B/C eligibility.
+- Qualifying-university list updates annually: 199 -> 200 (2026-01-01) -> 197 (2027-01-01, government gazette 2026-12-28). Whether one's school is on the current list decides B/C eligibility. University of British Columbia is on the aggregate eligible-university list (Immigration Department / Talent List official page); the 2027 update removed six institutions (Nagoya, Montreal, DTU, UC Santa Cruz, Dartmouth, Hotelschool The Hague) and added three (Xiamen, Pratt, UCD). UBC is not among the removals. Source tier: official list page for UBC inclusion; secondary press for the removal set. Confirm against the live list at application time.
 
 ### 2.2 Quality Migrant Admission Scheme (QMAS), ID(C)982 07/2026
 - From 2024-11-01 the points test was replaced by 12 criteria across six areas; applicants must meet at least 6. Annual quota removed from 2025.
@@ -78,9 +78,9 @@ Profile: born 2005 in mainland China, moved to Canada in grade 6, Canadian citiz
 
 - TTPS A: fails (no HKD 2.5M income).
 - TTPS B: fails (no >=3 years experience).
-- TTPS C: plausible only if UBC is on the current qualifying list and the 10,000 quota is still open; depends on graduation timing and list check.
+- TTPS C: UBC is on the qualifying list (confirmed), so the education leg is met for a 2027 bachelor's within 5 years. Remaining variables: whether the annual 10,000 quota is still open at application time, and whether graduation falls inside the "within 5 years" window.
 - QMAS: 12-of-6 needs item-by-item check; degree/bilingualism may count, higher-income and named-company items likely unmet. Paper qualification is not approval.
 - Restore Chinese nationality: possible but requires renouncing Canadian citizenship; treat as a high-cost, uncertain-timing last resort.
 - Mainland permanent residence: not realistic without a doctorate or 4-year key-region work.
 
-Boundary: all individual conclusions are inference, not fact. Confirm UBC's presence on the 2027 qualifying list and the exact renewal/renunciation sequence with the official authorities before deciding.
+Boundary: all individual conclusions are inference, not fact. Confirm the annual quota availability and graduation-window fit, and the exact renewal/renunciation sequence with the official authorities before deciding.
