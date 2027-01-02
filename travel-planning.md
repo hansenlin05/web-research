@@ -414,4 +414,22 @@ Hardened into local trip records on 2026-12-30. No gender-specific script was ad
 
 ---
 
-*Last updated: 2026-12-30. Sources re-verified on access dates above.*
+## 13. Land-border food, holiday campus access, and event entry wording (2026-12-29/30)
+
+**Conclusion on food carried into the United States by land from Canada.** Commercial bakery goods without meat, solid cheese that is not flowing or meat-filled, and shelf-stable chocolate or cookies are generally admissible. Fresh fruit is effectively barred from the Canadian land border, including citrus even when the fruit originated in the United States; fresh vegetables such as greenhouse cucumber are admissible only with commercial growing and origin evidence, so a traveller without labelled packaging should not carry them. Meat products are restricted by origin and processing. Declaring all agricultural items produces no penalty when an inspector rejects an item; failing to declare can bring a first-offence civil penalty up to US$1,000. Keep retail packaging, ingredient labels and receipts together to establish origin, and let the inspector make the final call.
+
+**Conclusion on a university campus as a holiday stop.** Check the academic calendar, library hours and visitor-centre hours together before scheduling a campus. During the winter break the teaching buildings require staff card access, the main library and visitor centre can be closed for consecutive days including New Year's Day, and only the outdoor quads and squares remain. The realistic outcome is an exterior walk past closed buildings, not an interior visit, so it should not displace a paid anchor on a short trip.
+
+**Conclusion on event access wording.** "An exclusion zone will be in place ... Visitors should expect progressively limited access to the grounds from entryways in the vicinity of the Space Needle beginning at 4:30 p.m." describes a progressively restricted set of entryways near one landmark, not a park-wide hard closure at that time. Other entrances and indoor venues remain accessible; a later arrival is possible but loses positions near the landmark. Read the scope qualifier and the time as separate facts and record both verbatim in the local evidence log.
+
+**Evidence and grading**.
+- [Tier 1, fact] CBP Article 1448 and the CBP agricultural-products traveller page; USDA APHIS milk/dairy and fruits/vegetables pages. Bakery goods without meat are enterable from all countries; citrus is barred from Canada land entry; declaration is required and undeclared items can be penalised. Accessed 2026-12-29.
+- [Tier 1, fact] University of Washington 2026-27 academic calendar, Suzzallo and Allen Library hours, and the university visitor-centre page. Winter break 12/19 to 1/3, libraries closed on 12/31 and 1/1, visitor centre closed on those holidays. Accessed 2026-12-30.
+- [Tier 1, fact] Seattle Center New Year's Eve event page. Progressive access limitation near the Space Needle from 16:30, with an exclusion zone tied to the fireworks. Accessed 2026-12-30.
+- [Inference] A solid retail cheese slice is not a flowing cheese; admissibility follows from the state and packaging rule, not from an item-specific approval. Mark as inference in traveller-facing notes.
+
+Hardened into `general-reusable-knowledge/topics/travel-planning.md` section 2 on 2026-12-31. Verbatim quotations and URLs stay in the local research log only.
+
+---
+
+*Last updated: 2026-12-31. Sources re-verified on access dates above.*
